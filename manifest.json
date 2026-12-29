@@ -1,0 +1,10 @@
+{
+  "id": "hover-sidebar-focus",
+  "name": "Hover Sidebar Focus",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Adds Arc/Zen-style hover sidebars and a focus mode that hides the tab and/or status bar.",
+  "author": "Trey A",
+  "authorUrl": "https://github.com/trey-a-12",
+  "isDesktopOnly": true
+}

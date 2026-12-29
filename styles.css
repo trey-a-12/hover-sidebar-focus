@@ -1,0 +1,131 @@
+body {
+  --hsf-ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --hsf-hover-range: 20px;
+  --hsf-hover-open-delay: 0ms;
+  --hsf-hover-linger: 50ms;
+  --hsf-hover-speed: 240ms;
+  --hsf-left-width: 280px;
+  --hsf-right-width: 280px;
+}
+
+/* Hide tab bar only when both sidebars are collapsed (never in pop-outs) */
+body.hsf-hide-tab-bar-active .workspace:not(.workspace-floating) .workspace-split.mod-root .workspace-tab-header-container {
+  display: none;
+  height: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Hide and hover-peek status bar */
+body.hsf-hide-status-bar-active .status-bar {
+  display: none;
+}
+
+body.hsf-hide-status-bar-active.hsf-status-hover .status-bar {
+  display: flex !important;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  background-color: var(--background-secondary);
+  border-top: 1px solid var(--background-modifier-border);
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.2);
+  transition: transform var(--hsf-hover-speed) var(--hsf-ease),
+              opacity var(--hsf-hover-speed) var(--hsf-ease);
+}
+
+/* Hover reveal breadcrumbs and active file title when both sidebars are collapsed */
+body.hsf-both-collapsed.hsf-hover-breadcrumbs .workspace-leaf-content .view-header :is(
+  .view-header-breadcrumb,
+  .view-header-breadcrumb-separator,
+  .view-header-title
+) {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--hsf-hover-speed) var(--hsf-ease);
+}
+
+body.hsf-both-collapsed.hsf-hover-breadcrumbs .workspace-leaf-content .view-header:is(:hover, :focus-within) :is(
+  .view-header-breadcrumb,
+  .view-header-breadcrumb-separator,
+  .view-header-title
+) {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Workspace-injected sidebar buttons */
+.hsf-sidebar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 6px;
+  border-radius: var(--radius-s);
+  color: var(--icon-color);
+  cursor: pointer;
+}
+
+.hsf-sidebar-btn:hover {
+  color: var(--icon-color-hover);
+  background-color: var(--background-modifier-hover);
+}
+
+.hsf-sidebar-btn-left {
+  margin-left: 4px;
+}
+
+.hsf-sidebar-btn-right {
+  margin-right: 4px;
+}
+
+/* Collapsed sidebars as flush, full-height edge overlays */
+body.hsf-hover-enabled .workspace-split.mod-sidedock.is-sidedock-collapsed {
+  display: flex !important;
+  position: fixed !important;
+  top: 0;
+  bottom: 0;
+  z-index: 45;
+  background-color: var(--background-secondary);
+  border-top: none;
+  border-bottom: none;
+  border-radius: 0;
+  box-shadow: var(--shadow-l, 0 12px 32px rgba(0, 0, 0, 0.28));
+  overflow: hidden;
+  transition: transform var(--hsf-hover-speed) var(--hsf-ease),
+              opacity var(--hsf-hover-speed) var(--hsf-ease);
+  pointer-events: none;
+  opacity: 0;
+}
+
+body.hsf-hover-enabled .workspace-split.mod-left-split.is-sidedock-collapsed {
+  left: 0;
+  border-left: none;
+  border-right: 1px solid var(--background-modifier-border);
+  width: var(--hsf-left-width, 280px) !important;
+  transform: translateX(-100%);
+}
+
+body.hsf-hover-enabled .workspace-split.mod-right-split.is-sidedock-collapsed {
+  right: 0;
+  border-right: none;
+  border-left: 1px solid var(--background-modifier-border);
+  width: var(--hsf-right-width, 280px) !important;
+  transform: translateX(100%);
+}
+
+body.hsf-hover-enabled.hsf-left-hover .workspace-split.mod-left-split.is-sidedock-collapsed,
+body.hsf-hover-enabled.hsf-right-hover .workspace-split.mod-right-split.is-sidedock-collapsed {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+body.hsf-hover-enabled .workspace-split.mod-sidedock.is-sidedock-collapsed > .workspace-tabs {
+  width: 100%;
+  height: 100%;
+}
+
+body.hsf-hover-enabled .workspace-split.mod-sidedock.is-sidedock-collapsed > .workspace-leaf-resize-handle {
+  display: none;
+}
