@@ -4,12 +4,13 @@ This is a plugin for [Obsidian](https://obsidian.md). With the toggle enabled, t
 
 By default, the tab bar, status bar, and breadcrumbs are hidden when both sidebars are collapsed, and sidebar hover is enabled; these can be changed in the plugin settings. The ribbon, if enabled, is unaffected and remains at the window edge.
 
-| <img width="1440" height="904" alt="Hover Sidebar Focus - Left Sidebar" src="https://github.com/user-attachments/assets/5abe9955-fb42-4e66-a1c7-965f1e64ac81" /> | <img width="1440" height="904" alt="Hover Sidebar Focus - Right Sidebar" src="https://github.com/user-attachments/assets/e4f92b6c-1bc5-442b-b782-4f82b12124a2" /> |
+| ![Left sidebar hover](Assets/hover-sidebar-focus_left_sidebar.png) | ![Left sidebar hover](Assets/hover-sidebar-focus_right_sidebar.png) |
 | - | - |
 | Left Sidebar | Right Sidebar |
 
-> Demo Video:
-> https://github.com/user-attachments/assets/1e0fe69d-8bcc-4c2d-8ffa-73557b54b09c
+Demo Video:
+
+https://github.com/user-attachments/assets/ab8b896b-6aa0-4580-864c-ba81ca4ba6b0
 
 ## Customizations
 
@@ -23,8 +24,7 @@ The following options can be customized via sliders in the Hover Sidebar Focus s
 
 A keyboard shortcut to expand/collapse both sidebars can also be assigned in the Obsidian "Hotkeys" tab of Settings, under the name "Hover Sidebar Focus: Expand/Collapse both sidebars". It can also be invoked via the Command Palette.
 
-<img width="1440" height="904" alt="Hover Sidebar Focus - Settings Tab" src="https://github.com/user-attachments/assets/c36f6973-6819-4384-aacd-7b56a63fc5bb" />
-
+![Left sidebar hover](Assets/hover-sidebar-focus_settings.png)
 
 ### Visibility Options
 
