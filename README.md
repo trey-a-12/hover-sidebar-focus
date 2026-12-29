@@ -10,7 +10,7 @@ By default, the tab bar, status bar, and breadcrumbs are hidden when both sideba
 
 Demo Video:
 
-![Hover Sidebar Focus Demo Video](hover-sidebar-focus_demo.gif)
+![Hover Sidebar Focus Demo](Assets/hover-sidebar-focus_demo.gif)
 
 ## Customizations
 
