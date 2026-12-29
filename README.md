@@ -22,7 +22,7 @@ The following options can be customized via sliders in the Hover Sidebar Focus s
 - Animation speed (ms)
 - Left and right hover sidebar width, respectively (px)
 
-A keyboard shortcut to expand/collapse both sidebars can also be assigned in the Obsidian "Hotkeys" tab of Settings, under the name "Hover Sidebar Focus: Expand/Collapse both sidebars". It can also be invoked via the Command Palette.
+A keyboard shortcut to expand/collapse both sidebars can also be assigned in the Obsidian "Hotkeys" tab of Settings, under the name "Hover Sidebar Focus: Expand/Collapse both sidebars". It can also be invoked via the Command Palette. Customizations are stored in a `data.json` file within the plugin folder.
 
 ![Left sidebar hover](Assets/hover-sidebar-focus_settings.png)
 
@@ -45,8 +45,12 @@ The following visibility options only take effect when both sidebars are collaps
 
 ## This Plugin Works Well With
 
+Most sidebar plugins should work well with this one, but below are a select few that I use/have personally used with Hover Sidebar Focus. I can't promise everything will be 100% compatible, but if you run across an issue, [submit a bug report](https://github.com/trey-a-12/hover-sidebar-focus/issues/new) and I'll give it a look. _I have no affiliation with these plugins, but love them anyway and think they're worth checking out for plugin synergies!_
+
 - [Hide Sidebars on Window Resize]([url](https://community.obsidian.md/plugins/obsidian-hide-sidebars-when-narrow)) by [nomarcub](https://community.obsidian.md/plugins/obsidian-hide-sidebars-when-narrow)
-    - _No affiliation; I just use this one in my setups as well!_
+- Vertical Tabs plugins such as [Vertical Tabs Lite](https://community.obsidian.md/plugins/vertical-tabs-lite) by [sumi-1124](https://community.obsidian.md/users/sumi-1124)
+- Alternative file navigators such as [Notebook Navigator](https://community.obsidian.md/plugins/notebook-navigator) by [johansan](https://community.obsidian.md/users/johansan) and [Lynx](https://community.obsidian.md/plugins/lynx) by [wocerwalker](https://community.obsidian.md/users/wockerwalker) (also shown in demo assets)
+    - I recommend increasing the hover sidebar width to use with these plugins if you want to see their folder and file panes at the same time, or you can make it narrow to only show one pane at a time in the hover overlay!
 - This plugin has 0% dependency on [Style Settings](https://community.obsidian.md/plugins/obsidian-style-settings), and does not interact or interfere with it in any way.
 
 ## Development
