@@ -63,4 +63,4 @@ The [Prismatica](https://community.obsidian.md/themes/prismatica) theme by [br1g
 
 ## License
 
-Standard MIT license.
+Standard [MIT license](LICENSE).
