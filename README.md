@@ -45,8 +45,6 @@ The following visibility options only take effect when both sidebars are collaps
 
 ## Development
 
-This plugin follows the structure of the [Obsidian Sample Plugin](https://github.com/obsidianmd/obsidian-sample-plugin), see further details there. Contributions are welcome.
-
 The [Google](https://google.org) [Gemini AI](gemini.google.com) was used in the creation and editing of this plugin, though all testing and features were proposed, tested, and verified manually by [a real human](https://github.com/trey-a-12) on a real device (Apple M4 MacBook Air), as was the writing of this README.
 
 ## Credits
