@@ -2,7 +2,7 @@
 
 This is a plugin for [Obsidian](https://obsidian.md). With the toggle enabled, the left and right sidebars (when unpinned) will show hover overlays upon coming into edge trigger range with the mouse, not moving the note contents in the process.
 
-By default, the tab bar, status bar, and breadcrumbs are hidden when both sidebars are collapsed, and sidebar hover is enabled; these can be changed in the plugin settings. The ribbon is unaffected and remains at the window edge.
+By default, the tab bar, status bar, and breadcrumbs are hidden when both sidebars are collapsed, and sidebar hover is enabled; these can be changed in the plugin settings. The ribbon, if enabled, is unaffected and remains at the window edge.
 
 https://github.com/user-attachments/assets/1e0fe69d-8bcc-4c2d-8ffa-73557b54b09c
 
