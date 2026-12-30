@@ -55,7 +55,7 @@ Most sidebar plugins should work well with this one, but below are a select few 
 
 ## Development
 
-The [Google](https://google.org) [Gemini AI](gemini.google.com) was used in the creation and editing of this plugin, though all testing and features were proposed, tested, and verified manually by [a real human](https://github.com/trey-a-12) on a real device (Apple M4 MacBook Air), as was the writing of this README.
+The [Google](https://google.org) [Gemini AI](https://gemini.google.com) was used in the creation and editing of this plugin, though all testing and features were proposed, tested, and verified manually by [a real human](https://github.com/trey-a-12) on a real device (Apple M4 MacBook Air), as was the writing of this README.
 
 ## Credits
 
