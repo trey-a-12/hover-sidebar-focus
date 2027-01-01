@@ -4,7 +4,7 @@ This is a desktop-only plugin for [Obsidian](https://obsidian.md). With the togg
 
 By default, the tab bar, status bar, and breadcrumbs are hidden when both sidebars are collapsed, and sidebar hover is enabled; these can be changed in the plugin settings. The ribbon, if enabled, is unaffected and remains at the window edge.
 
-| ![Left sidebar hover](Assets/hover-sidebar-focus_left_sidebar.png) | ![Left sidebar hover](Assets/hover-sidebar-focus_right_sidebar.png) |
+| ![Left sidebar hover](Assets/hover-sidebar-focus_left_sidebar.png) | ![Right sidebar hover](Assets/hover-sidebar-focus_right_sidebar.png) |
 | - | - |
 | Left Sidebar | Right Sidebar |
 
