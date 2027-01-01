@@ -68,3 +68,11 @@ The [Prismatica](https://community.obsidian.md/themes/prismatica) theme by [br1g
 ## License
 
 Standard [MIT license](LICENSE).
+
+## Changelog
+
+- Release [1.0.1](https://github.com/trey-a-12/hover-sidebar-focus/releases/tag/1.0.1) (2027-01-01):
+    - Updated `main.js`
+    - Added the ability to "Toggle hide tab bar" via Command Palette and/or a Hotkey
+- Release [1.0.0](https://github.com/trey-a-12/hover-sidebar-focus/releases/tag/1.0.0) (2026-12-29):
+    - Initial release.
