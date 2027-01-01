@@ -1,4 +1,4 @@
-const { Plugin, PluginSettingTab, Setting, setIcon } = require("obsidian");
+const { Plugin, PluginSettingTab, Setting, Notice, setIcon } = require("obsidian");
 
 const SIDES = ["left", "right"];
 const TARGETS = ["left", "right", "status"];
@@ -229,6 +229,15 @@ module.exports = class HoverSidebarFocusPlugin extends Plugin {
     this.hoverController = new HoverSidebarController(this.app, () => this.settings, () => this.syncWorkspaceButtons());
     this.addSettingTab(new HoverSidebarFocusSettingTab(this.app, this));
     this.addCommand({ id: "expand-collapse-both-sidebars", name: "Expand/Collapse both sidebars", callback: () => this.hoverController.toggleBothSidebars() });
+    this.addCommand({
+      id: "toggle-hide-tab-bar",
+      name: "Toggle hide tab bar",
+      callback: async () => {
+        this.settings.hideTabBar = !this.settings.hideTabBar;
+        await this.saveSettings();
+        new Notice(`Hide tab bar: ${this.settings.hideTabBar ? "on" : "off"}`);
+      },
+    });
 
     const sync = () => { this.syncWorkspaceButtons(); this.hoverController?.setupSplitObserver(); this.hoverController?.scheduleSync(); };
     this.registerEvent(this.app.workspace.on("layout-change", sync));
@@ -305,3 +314,4 @@ module.exports = class HoverSidebarFocusPlugin extends Plugin {
     else anchor.insertBefore(btn, anchor.firstChild);
   }
 };
+/* nosourcemap */
